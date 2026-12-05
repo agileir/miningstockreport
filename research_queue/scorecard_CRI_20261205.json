@@ -1,0 +1,52 @@
+{
+  "ticker": "CRI",
+  "exchange": "TSXV",
+
+  "management_score": 2,
+  "management_notes": "CEO Conan McIntyre has been in place since the May 2026 leadership restructuring (Paul Sobie stepped down). CFO Eric Tsung (CPA, CGA, 20+ years corporate finance/accounting experience) appointed effective November 1, 2026 — approximately 34 days into the role with no adverse disclosures. No confirmed insider-buying signals detected across four consecutive daily runs (Dec 2–5, 2026). The team has not demonstrated a proven track record of advancing a junior through resource definition to shareholder value creation; share price remains at multi-cent levels with ~317M shares outstanding. CFO appointment is a stabilising step but insufficient to raise the score from 2 until there is evidence of capital markets execution or insider alignment.",
+
+  "geology_score": 3,
+  "geology_notes": "Black Raven Antimony-Gold Property (~60 km northwest of Gander, NL) is a past-producing site. Spring 2026 final assays (released August 28, 2026) confirmed 19.23% Sb over 1.40 m at Frost Cove North, with structural continuity over 800 m; a copper-silver prospect (0.78% Cu, 61.2 g/t Ag over 6.22 m) was delineated alongside 20 gold-silver-molybdenum-lead-zinc veins in a 150 m wide swarm at Pomley Cove Pond. The January 2026 AccessNewswire release (news ID 1123896 — 'Churchill Intersects High Tenor Antimony and Discovers a Significant New Gold-Silver System at Black Raven') covered fall 2025 program results, not a new 2026 release (confirmed today via finanznachrichten.de URL date prefix '2026-01'). Finviz news ID 67584 referencing 'Churchill Very Pleased to Report High-Grade Antimony >10%Sb and Gold >1.0g/t Au at Black Raven Past Producers NL' continues to represent an apparent fall 2026 program release; content and publication date remain unverifiable from cloud runner (TipRanks destination page network-blocked). No NI 43-101 compliant resource estimate exists. Score holds at 3 pending confirmed fall 2026 assay content.",
+
+  "capital_score": 3,
+  "capital_notes": "316,681,940 shares issued and outstanding; 342,756,940 fully diluted — approximately 8.2% overhang (2,625,000 warrants + 23,450,000 options), sourced from Q1 2026 MD&A, extracted 2026-05-14. Strike prices and expiries for both warrant and option tranches were not extractable from the MD&A summary table. No flow-through tranches detected in extracted data. No confirmed new financing news detected across four consecutive daily runs (Dec 2–5, 2026). At current price levels any equity financing would be heavily dilutive. Cap structure is mid-range for a micro-cap TSXV explorer at this pre-resource stage. Extracted cap-table data is from April 2026 interim MD&A; a fall 2026 financing is possible but unconfirmed.",
+
+  "catalyst_score": 3,
+  "catalyst_notes": "Fall 2026 drill program at Frost Cove is active/completed. Finviz news ID 67584 confirmed in four consecutive daily searches (Dec 2–5, 2026) references 'Very Pleased to Report High-Grade Antimony >10%Sb and Gold >1.0g/t Au at Black Raven' — this appears to represent fall 2026 program assay results but full content and exact publication date cannot be confirmed (TipRanks destination page network-blocked). Today's search clarified that AccessNewswire 1123896 was a January 2026 release (fall 2025 program), not a new December 2026 release. If the Finviz 67584 release is dated November–December 2026, the primary near-term catalyst may already have materialised. Additional near-term catalysts: (1) maiden drill announcement at Golden Baie; (2) maiden resource estimate; (3) antimony's critical mineral designation across the US, Canada, and EU continues to drive strategic attention. Score holds at 3.",
+
+  "acquisition_score": 2,
+  "acquisition_notes": "No NI 43-101 resource estimate in place; P/NAV comparison is not calculable; nav_per_share is null. The strategic acquisition thesis is real — antimony is on US, Canadian, and EU critical minerals lists due to its use in munitions, flame retardants, and battery technology — and the fall 2026 program's apparent high-grade stibnite results (grades purportedly >10% Sb) may strengthen the technical case for acquirer interest. However, acquirers require a resource estimate before valuing a property. At the current market cap, entry cost is low, but no near-term acquisition event is likely without a resource. Score stays 2.",
+
+  "verdict": "WATCH",
+  "analyst_summary": "Churchill Resources (TSXV: CRI) is a micro-cap antimony-gold explorer in Newfoundland with two properties (Black Raven, Golden Baie). Spring 2026 final assays at Black Raven returned 19.23% Sb over 1.40 m at Frost Cove North — an exceptional grade by any standard. Antimony's critical mineral designation across the US, Canada, and EU adds meaningful strategic weight. Status as of December 5, 2026 (fourth consecutive daily run): search results continue to surface Finviz news ID 67584 referencing 'Churchill Very Pleased to Report High-Grade Antimony >10%Sb and Gold >1.0g/t Au at Black Raven Past Producers NL' in all four daily searches (Dec 2–5); full content and exact publication date remain unverifiable from this cloud runner (TipRanks destination network-blocked). Today's run clarified a question from yesterday: AccessNewswire 1123896 ('Churchill Intersects High Tenor Antimony and Discovers a Significant New Gold-Silver System...') is a January 2026 release covering fall 2025 program results, confirmed via finanznachrichten.de syndication URL date prefix '2026-01' — it is not a new December 2026 release. Manual verification is recommended: visit churchillresources.com or SEDAR+ directly to confirm publication date and full assay content of Finviz 67584. If fall 2026 program grades exceed Spring 2026 results (19.23% Sb / 1.40 m), this becomes a BUY candidate. CFO Eric Tsung is approximately 34 days into his role. Core risks remain pre-resource stage: no NI 43-101 estimate, no formal mine plan, 317M shares outstanding. Key watch triggers: (1) confirmation and content of fall 2026 assay release; (2) maiden resource estimate; (3) formal drill announcement at Golden Baie; (4) strategic partnership or offtake driven by antimony supply-chain urgency. Cap-table from Q1 2026 MD&A (extracted 2026-05-14); strike/expiry on warrants and options not available from extraction. No resource/reserve data in NI 43-101 extraction.",
+  "confidence": "low",
+
+  "nav_per_share": null,
+  "current_price": null,
+
+  "resource_measured": null,
+  "resource_indicated": null,
+  "resource_inferred": null,
+  "reserve_proven": null,
+  "reserve_probable": null,
+
+  "shares_issued_outstanding": 316681940,
+  "shares_fully_diluted": 342756940,
+
+  "share_instruments": [
+    {
+      "type": "warrant",
+      "count": 2625000,
+      "strike_price": null,
+      "expiry": null,
+      "notes": "Summary count from Q1 2026 MD&A — strike/expiry not extracted"
+    },
+    {
+      "type": "option",
+      "count": 23450000,
+      "strike_price": null,
+      "expiry": null,
+      "notes": "Summary count from Q1 2026 MD&A — strike/expiry not extracted"
+    }
+  ]
+}
