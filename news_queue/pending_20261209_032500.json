@@ -1,0 +1,101 @@
+[
+  {
+    "headline": "GOLD FADES TO $3,750 AS FOMC CONVENES — 25-BP HIKE PRICED IN, DOT PLOT AND THURSDAY CPI THE REAL BINARY EVENTS",
+    "url": "https://www.fxstreet.com/news/gold-loses-momentum-to-near-3-750-ahead-of-fed-rate-decision-202612082319",
+    "source_name": "FX Street",
+    "category_slug": "gold-silver",
+    "snippet": "Spot gold slipped toward $3,750 overnight as the Fed's two-day December meeting opened, with the market treating a 25-basis-point hike to 4.00%–4.25% as fully priced. The rate decision itself is expected Wednesday; Thursday's November CPI print is considered the more market-moving event — a soft number could trigger a dovish-hike dynamic and short-covering toward $4,500 resistance, while a hot number keeps the pressure on gold equities.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "USA RARE EARTH SINKS 12%, MP MATERIALS DOWN 5% — PENTAGON ESCAPE HATCH FOR CHINESE MINERALS GUTS DOMESTIC SUPPLY THESIS",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-sinks-12-172604261.html",
+    "source_name": "Yahoo Finance",
+    "category_slug": "rare-earths",
+    "snippet": "USA Rare Earth (USAR) plunged 12% and MP Materials (MP) fell 5% after reports that the Pentagon will continue granting waivers allowing defence buyers to purchase Chinese rare earth materials, undermining the trade-restriction thesis that had driven domestic producers higher. The sector staged a partial recovery on December 8 — USAR +7%, MP +8% — on optimism around US-China rare earth talks, but the two-day net move remains sharply negative for investors who bought the domestic-supply-chain narrative.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "COPPER RECLAIMS $12,300 AS CHINA NOVEMBER IMPORTS HIT 503,000T — UP 11% MONTH-ON-MONTH, BOUNCING FROM 2026 LOW",
+    "url": "https://bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
+    "source_name": "Bloomberg",
+    "category_slug": "copper-base-metals",
+    "snippet": "LME three-month copper climbed back toward $12,300 per tonne on December 8 after shedding nearly 3% over two sessions, as China's November copper import data showed an 11% month-on-month jump to 503,000 tonnes with the Yangshan premium holding at $435 per tonne. The metal had hit a 2026 low of $11,571 on November 25 during the AI-investment selloff; Citi has since trimmed its three-month price target to $13,300 from $14,500, citing rising LME warehouse inventories up 50% since mid-October.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "ENERGY FUELS LAUNCHES WHITE MESA URANIUM CAMPAIGN — TARGETING 1 MILLION LBS U3O8 FROM PINYON PLAIN AND LA SAL BY Q1 2027",
+    "url": "https://www.gurufocus.com/news/9214742/energy-fuels-uuuu-to-launch-major-uranium-processing-at-white-mesa-mill-in-december-2026",
+    "source_name": "GuruFocus",
+    "category_slug": "uranium-energy",
+    "snippet": "Energy Fuels (NYSE: UUUU) has begun its major December uranium processing campaign at the White Mesa Mill in Utah, targeting approximately 1 million pounds of U3O8 concentrate by Q1 2027, sourced from active mine feed at the Pinyon Plain Mine in Arizona and the La Sal Complex in Utah. The campaign marks one of the largest single uranium processing runs at White Mesa in several years and comes as spot uranium holds above US$89/lb — above the $85 figure cited in earlier 2026 forecasts.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "HADES RESOURCES SIGNS UKRAINE URANIUM MOU — JOINT EXTRACTION WITH STATE-OWNED SKHIDGZK, NO DEPOSIT OR FUNDING NAMED",
+    "url": "https://discoveryalert.com/news/ukraine-uranium-mining-skhidgzk-hades-december-2026/",
+    "source_name": "Discovery Alert",
+    "category_slug": "uranium-energy",
+    "snippet": "Germany's Hades Resources signed a memorandum of understanding on December 7 with Ukraine's state-owned SkhidGZK to jointly develop uranium extraction in Ukraine — a country that holds uranium resources but only about 2% in sandstone suited to lower-cost in-situ recovery, with the remaining 98% requiring deep underground mining. No deposit, production target, or funding figure was named in the MOU, making this an early-stage geopolitical positioning play rather than a near-term production story.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "FIRST MINING GOLD OPENS SECOND DISCOVERY FRONT AT DUPARQUET — NEW CVD ZONE RETURNS 3.03 g/t Au OVER 25m, 1.7 KM CORRIDOR",
+    "url": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/1525-tsx/ff/216137-first-mining-reports-new-discovery-zone-at-duparquet-gold-project-and-intersects-3-03-g-t-au-over-25-m-including-17-04-g-t-au-over-2-5-m-at-cvd-target.html",
+    "source_name": "Junior Mining Network",
+    "category_slug": "exploration-discovery",
+    "snippet": "First Mining Gold (TSX: FF) reported a new discovery zone at the CVD Target within the Duparquet Gold Project in Quebec's Abitibi belt — separate from the previously announced Miroir zone — with the best intersection returning 3.03 g/t Au over 25 metres including 17.04 g/t Au over 2.5 metres. The company has now drilled 7,280 metres in 33 holes at CVD, tracing a mineralised corridor approximately 1.7 kilometres long, adding a second high-priority drill front ahead of the Q1 2027 resource update.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "LATIN METALS TAKES $42.6M PERU COPPER ROYALTY FROM MINSUR — LACSHA PROJECT TRANSFERS TO MAJOR, EXPLORER RETAINS PERPETUAL STREAM",
+    "url": "https://mining.com/latin-metals-lands-42-6-million-peru-copper-deal-with-minsur",
+    "source_name": "MINING.COM",
+    "category_slug": "mergers-acquisitions",
+    "snippet": "Latin Metals (TSX-V: LMS) has agreed to transfer full ownership of the Lacsha copper project in Peru to Minsur — one of South America's largest mining groups — in a deal valued at $42.6 million that leaves Latin Metals with a permanent production royalty on the asset. The structure illustrates the royalty-creation model for junior explorers: generate value through discovery, sell operatorship to a funded major, and retain perpetual revenue exposure without the capital intensity of development.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "DISCOVERY MINING ACQUIRES SPROTT'S 33.7M GALLEON GOLD SHARES IN ALL-SHARE DEAL — TSX APPROVAL PENDING",
+    "url": "https://www.tipranks.com/news/company-announcements/discovery-reports-agreement-to-acquire-galleon-shares",
+    "source_name": "TipRanks",
+    "category_slug": "mergers-acquisitions",
+    "snippet": "Discovery Mining (TSX: DSV) agreed on December 7 to acquire 33,753,784 Galleon Gold common shares from a company linked to mining financier Eric Sprott in an all-share transaction subject to Toronto Stock Exchange approval. The deal is notable as a signal that Sprott-associated capital is rotating out of Galleon Gold toward Discovery Mining's portfolio at this stage of the exploration cycle.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "EU DESIGNATES 19 OVERSEAS CRITICAL RAW MATERIALS PROJECTS — 8 ARE IN CANADA, SPANNING LITHIUM, COPPER AND RARE EARTHS",
+    "url": "https://discoveryalert.com/news/eu-critical-raw-materials-projects-canada-december-2026",
+    "source_name": "Discovery Alert",
+    "category_slug": "market-macro",
+    "snippet": "The European Union formally named 19 overseas strategic raw materials projects under its Critical Raw Materials Act framework in December 2026, with eight of the designated projects located in Canada — covering lithium, copper, cobalt, and rare earth elements. EU strategic designation opens access to accelerated permitting support, potential off-take agreements with European buyers, and preferential consideration in EU critical minerals procurement — providing a significant new demand-pull pathway for TSX-V juniors with projects in the designated categories.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "GOLD MINERS HAVE GAINED TWICE AS MUCH AS GOLD FROM RECENT LOWS — IS THE EQUITY RERATING AHEAD OF THE METAL A BUY SIGNAL?",
+    "url": "https://news.futunn.com/en/post/1006801222/has-gold-bottomed-out-gold-mining-stocks-have-risen-twice",
+    "source_name": "Futunn",
+    "category_slug": "opinion-analysis",
+    "snippet": "An analysis circulating on December 8–9 notes that the GDX has gained roughly twice the percentage move of spot gold from the late-November 2026 lows — a classic equity-leads-metal divergence that has preceded sustained gold bull legs in 2016 and 2020. The piece frames the question as whether this outperformance represents genuine re-rating (suggesting bottoming) or a short-covering spike that exhausts before the metal confirms the move, recommending royalty names and sub-$1,800 AISC operators as the highest-conviction expression of the trade.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "ZACKS: BARRICK, NEWMONT AND B2GOLD AMONG TOP 3 GOLD MINING STOCKS FOR 2027 — EARNINGS GROWTH, COST DISCIPLINE CITED",
+    "url": "https://www.zacks.com/stock/news/3041429/3-gold-mining-stocks-for-2027-as-investors-weigh-inflation-and-rates",
+    "source_name": "Zacks",
+    "category_slug": "opinion-analysis",
+    "snippet": "Zacks Investment Research's December 8 screen for 2027 gold mining stock picks highlights Barrick (expected 16.2% year-over-year earnings growth in 2027), Newmont (leading on valuation after the mid-year drawdown), and B2Gold (flagged for its relatively higher AISC as a risk to watch). The piece frames the selection around investor uncertainty over whether the Fed's tightening cycle will spill into 2027 and argues that miners with proven cost discipline and balance-sheet strength will outperform in a rangebound gold price environment.",
+    "is_featured": false,
+    "is_breaking": false
+  }
+]
