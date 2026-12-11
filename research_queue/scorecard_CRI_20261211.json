@@ -1,0 +1,52 @@
+{
+  "ticker": "CRI",
+  "exchange": "TSXV",
+
+  "management_score": 2,
+  "management_notes": "Small team typical of TSXV-stage antimony juniors. No significant management changes disclosed since the Golden Baie option acquisition (Q1 2026). The May 2026 correction of previously-disclosed Frost Cove drilling results — attributed to internal data compilation discrepancies — is a minor but noted data-management concern. Insider ownership details are not disclosed in available IR materials; assumed moderate. No track record of advancing a comparable project to production or through a formal resource estimate.",
+
+  "geology_score": 3,
+  "geology_notes": "Black Raven (Newfoundland) returned final assays of 19.23% Sb over 1.40m in August 2026 — high-grade for vein-hosted stibnite. Frost Cove corrected results (May 2026) confirmed 7.25% Sb over 1.98m. Maiden intersections along approximately 800m of structural continuity announced in January 2026. Golden Baie option (TSXV approved March 2026) adds a second antimony-gold property in central Newfoundland. The limiting factor: no NI 43-101 resource estimate exists; the August 2023 technical report (43-101) remains the most recent qualified person filing. Grade quality is genuine but the resource extent is unquantified.",
+
+  "capital_score": 3,
+  "capital_notes": "316.7M shares issued, 342.8M fully diluted (from Q1 2026 MD&A filed April 29, 2026). Outstanding dilution instruments: 2,625,000 warrants and 23,450,000 options — combined 8.2% of shares outstanding — manageable but options are elevated relative to typical TSXV peers. No flow-through tranches detected in filings through April 2026. Share count is high for the current exploration stage, implying prior rounds have diluted generously; future drilling will require additional financings, adding incremental dilution risk.",
+
+  "catalyst_score": 2,
+  "catalyst_notes": "August 28, 2026 final assay release remains the last material news event; 105 days of silence as of December 11, 2026 — well past a full quarter with no new program or financing announcement. No announced fall 2026 drilling program, resource estimate timeline, or financing has been disclosed. Potential upcoming catalysts: new drill program, resource estimate initiation, or geopolitical developments escalating antimony strategic premiums (China export restrictions). Score remains at 2 reflecting sustained silence extending past a full quarter.",
+
+  "acquisition_score": 2,
+  "acquisition_notes": "No NI 43-101 resource estimate precludes any P/NAV comparison. Antimony's critical mineral designation in Canada and China's approximately 80% global supply concentration create a strategic backstop for Canadian stibnite assets. However, without a quantified resource, strategic buyers cannot base offers on NAV multiples. Comparable transactions for pre-resource stibnite assets in Canada are sparse. Score reflects speculative strategic positioning only, not any calculable acquisition premium.",
+
+  "verdict": "WATCH",
+  "analyst_summary": "Churchill Resources holds one of the few high-grade antimony projects in Canada — a commodity with mounting strategic importance as Western nations work to reduce dependence on Chinese supply. Black Raven's August 2026 final assays (19.23% Sb/1.40m) and Frost Cove's corrected results (7.25% Sb/1.98m) confirm economics-grade stibnite at surface, and the Golden Baie option adds a second Newfoundland footprint. The core problem: 105 days of silence since the last news release (now well past a full quarter), no NI 43-101 resource estimate, and a share count approaching 317M that will require dilutive future financings to advance. The May 2026 results correction was minor but flags a data-management process worth monitoring. WATCH until the company initiates a resource estimate or announces a credible new drilling program with a funded budget and timeline.",
+  "confidence": "low",
+
+  "nav_per_share": null,
+  "current_price": null,
+
+  "resource_measured": null,
+  "resource_indicated": null,
+  "resource_inferred": null,
+  "reserve_proven": null,
+  "reserve_probable": null,
+
+  "shares_issued_outstanding": 316681940,
+  "shares_fully_diluted": 342756940,
+
+  "share_instruments": [
+    {
+      "type": "warrant",
+      "count": 2625000,
+      "strike_price": null,
+      "expiry": null,
+      "notes": "Summary count only — strike/expiry not extracted from MD&A summary table"
+    },
+    {
+      "type": "option",
+      "count": 23450000,
+      "strike_price": null,
+      "expiry": null,
+      "notes": "Summary count only — strike/expiry not extracted from MD&A summary table"
+    }
+  ]
+}
