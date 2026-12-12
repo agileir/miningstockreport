@@ -1,0 +1,101 @@
+[
+  {
+    "headline": "GOLD BOUNCES TO $3,744 FROM NOV 25 LOW — RECOVERY ATTEMPT AS OIL DROP EASES INFLATION PRESSURE",
+    "url": "https://www.kitco.com/price/precious-metals",
+    "source_name": "Kitco",
+    "category_slug": "gold-silver",
+    "snippet": "Gold spot hit $3,744 on December 12 as the metal attempts recovery from its November 25 low of $3,427, a 39% correction from the January 2026 high of $5,608. Silver holding at $43.69–$44.54 with the gold-silver ratio near 85. Kitco attributes the bounce to easing inflation concerns after a pullback in oil prices.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "US CORE CPI HITS PERIODIC HIGH — FED RATE HIKE PATH INTACT, COPPER FALLS UNDER DOLLAR PRESSURE",
+    "url": "https://news.metal.com/newscontent/SCOYEJ4UHZQ7QV7NRDL2QUEXIHCLP6L74MLGY3I-us-core-inflation-rises-to-a-periodic-high-copper-prices-fall-under-pressure-smm-copper-morning-comment",
+    "source_name": "Shanghai Metals Market (SMM)",
+    "category_slug": "copper-base-metals",
+    "snippet": "US core CPI YoY rose to a periodic high, keeping expectations for further Federal Reserve rate hikes firmly in place. COMEX copper fell under dollar pressure to approximately $5.40/lb, now down 12.6% over the past month. SMM notes inflation stickiness is extending headwinds for base metals demand broadly.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "ENERGY FUELS (UUUU) LAUNCHES URANIUM PROCESSING RUN AT WHITE MESA MILL — 1 MILLION LB U3O8 TARGET",
+    "url": "https://www.metaltechnews.com/story/2026/11/25/tech-metals/energy-fuels-targets-1m-pounds-of-uranium/3036.html",
+    "source_name": "Metal Tech News",
+    "category_slug": "uranium-energy",
+    "snippet": "Energy Fuels has begun a major uranium processing campaign at its White Mesa Mill in Utah, the only operating conventional uranium mill in the US, targeting approximately 1 million pounds of U3O8 concentrate by early 2027. The processing run represents a significant near-term domestic uranium production milestone as demand projections continue to rise.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "STORM EXPLORATION FINDS COPPER-ZINC SEMI-MASSIVE SULPHIDES AT SYNDICATE LAKE VMS, ONTARIO",
+    "url": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/2378-tsx-venture/strm/216219-storm-discovers-new-copper-and-zinc-mineralisation-at-gold-standard.html",
+    "source_name": "Junior Mining Network",
+    "category_slug": "exploration-discovery",
+    "snippet": "Storm Exploration (TSXV: STRM) discovered a new outcrop of semi-massive sulphides in the Syndicate Lake VMS system at its Gold Standard Project in Northern Ontario. Grab samples returned up to 0.28% Cu and 0.45% Zn. All 2026 field work is now complete; drill follow-up is planned for 2027.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "AFFINITY METALS WRAPS 716KM DRONE MAG SURVEY AT DISCOVERY LAKE GOLD — DRILL TARGETS DEFINED, NW ONTARIO",
+    "url": "https://juniorminingnetwork.com/junior-miner-news/press-releases/2337-cse/aff/216341-affinity-metals-completes-high-resolution-drone-magnetic-survey-to-refine-drill-targets-at-discovery-lake-gold-project-in-nw-ontario.html",
+    "source_name": "Junior Mining Network",
+    "category_slug": "exploration-discovery",
+    "snippet": "Affinity Metals (CSE: AFF) completed a 716-line-kilometre drone magnetic survey at its Discovery Lake Gold Project near Sioux Lookout, Ontario. The high-resolution survey flown at 50-metre line spacing will be used to prioritize drill targets for an upcoming campaign at the project.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "USA RARE EARTH -8%, MP MATERIALS -7% IN DEC 10 SECTOR ROUT — CHINA THAW ERODES DOMESTIC SUPPLY THESIS",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-sinks-8-201135883.html",
+    "source_name": "Yahoo Finance",
+    "category_slug": "rare-earths",
+    "snippet": "USA Rare Earth fell approximately 8% and MP Materials dropped 7% in a broad December 10 sector sell-off, a separate event from the December 7 Pentagon waiver-driven decline. USA Rare Earth is now down 43% year-to-date as improving US-China diplomatic relations continue to weigh on the domestic rare earth supply thesis.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "WHITEHAWK MINERALS LOGS 26TH APPALACHIAN ROYALTY DEAL — $205M TOTAL DEPLOYED SINCE JUNE 2026 IPO",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-9-whitehawk-minerals-corp-announces-acquisition-of-additional-appalachia-mineral-and-royalty-interests",
+    "source_name": "Business Wire",
+    "category_slug": "mergers-acquisitions",
+    "snippet": "WhiteHawk Minerals Corp. completed its 26th acquisition of Appalachian mineral and royalty interests since its June 2026 IPO, bringing total deployed capital to approximately $205.2 million. The pace of deal activity signals sustained institutional demand for US royalty structures in Appalachian mineral plays.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "CHINA RARE EARTH EXPORT PAUSE EXTENDED TO JANUARY 10, 2027 — 18 OF 19 SMM BENCHMARKS ROSE IN DECEMBER",
+    "url": "https://rare-earth-mining.com/rare-earth-market-outlook-december-2026/",
+    "source_name": "Rare Earth Mining",
+    "category_slug": "rare-earths",
+    "snippet": "China's export pause on select rare earth materials now runs through January 10, 2027. SMM data shows 18 of 19 tracked rare earth benchmarks rose in December with an average gain of 4.81%, suggesting physical demand remains firm despite broad weakness in US-listed rare earth equities. Markets await Beijing's next policy signal.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "AMERICAN OCEAN MINERALS REBRANDS AS ODYSSEY MARINE EXPLORATION AFTER MERGER — DEEP-SEA MINERALS PUSH BEGINS",
+    "url": "https://tipranks.com/news/company-announcements/american-ocean-minerals-completes-merger-and-reorganizes-business",
+    "source_name": "TipRanks / PR Newswire",
+    "category_slug": "mergers-acquisitions",
+    "snippet": "American Ocean Minerals completed its merger with Legacy AOM and reorganized as Odyssey Marine Exploration, issuing approximately 24.8 million common shares as merger consideration. The rebrand marks a renewed push into deep-sea mineral exploration, an emerging frontier for critical metals supply diversification.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "GOLD MINERS AT MID-CYCLE, NOT LATE — ROYALTY STOCKS RESILIENT AS RECORD AISC SQUEEZES PRODUCERS",
+    "url": "https://discoveryalert.com/analysis/gold-mining-stocks-mining-clock-cycle-december-2026/",
+    "source_name": "Discovery Alert",
+    "category_slug": "opinion-analysis",
+    "snippet": "Discovery Alert's mining clock analysis places gold equities mid-cycle rather than late, arguing the sector's sharp 2026 correction has been misread as a structural top. Royalty companies are demonstrating resilience as mid-tier and senior producers absorb record all-in sustaining costs of $1,930/oz. The piece sees meaningful upside for well-positioned long-term holders.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "UBS TRIMS 2026 GOLD TARGET TO $4,250 FROM $4,500 — BMO BULL CASE REMAINS $6,300 AS SPOT HOLDS $3,744",
+    "url": "https://stockmarketwatch.com/metal/gold/reports/december-2026",
+    "source_name": "Stock Market Watch",
+    "category_slug": "opinion-analysis",
+    "snippet": "UBS lowered its 2026 year-end gold price target to $4,250/oz from $4,500, citing sticky inflation and ongoing Fed rate hike expectations. BMO maintains a bull case near $6,300, while spot gold sits at $3,744. The divergence in bank forecasts reflects genuine uncertainty about whether November's low marks a floor or a pause before further weakness.",
+    "is_featured": false,
+    "is_breaking": false
+  }
+]
