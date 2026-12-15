@@ -1,0 +1,92 @@
+[
+  {
+    "headline": "ORANO SAYS URANIUM PRICES HIT THRESHOLD FOR NEW MINE LAUNCHES — DEMAND COULD DOUBLE BY 2040",
+    "url": "https://www.miningweekly.com/article/french-miner-says-uranium-prices-high-enough-to-launch-projects-2026-12-15",
+    "source_name": "Mining Weekly",
+    "category_slug": "uranium-energy",
+    "snippet": "French uranium giant Orano says current market prices have crossed the threshold needed to justify launching new mining projects, with demand potentially doubling by 2040. The company may revive a mothballed Namibian project as early as 2028, while continuing legal action against Niger's military junta over the seizure of its Somair mine assets — a supply disruption Orano says remains unresolved.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "USA RARE EARTH RAISES $300M IN SHARES, TURNS DOWN $1.6B GOVERNMENT BACKSTOP",
+    "url": "https://www.mining.com/web/usa-rare-earth-raises-300-million-in-share-offering-avoids-government-funding/",
+    "source_name": "Mining.com",
+    "category_slug": "rare-earths",
+    "snippet": "USA Rare Earth has completed a $300 million equity offering and rejected access to a $1.6 billion U.S. government financing package, saying private capital preserves strategic flexibility the federal funding's conditions would restrict. The company is directing proceeds toward heavy rare earth production expansion — the segment most critical to U.S. domestic supply-chain independence from China.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "MALAWI OPENS LINDIAN RESOURCES' KANGANKUNDE MINE — FIRST RARE EARTHS SHIPMENT DUE BEFORE YEAR-END",
+    "url": "https://malawi24.com/2026/12/14/malawi-opens-major-rare-earths-mine",
+    "source_name": "Malawi24",
+    "category_slug": "rare-earths",
+    "snippet": "Lindian Resources' Kangankunde rare earths project in Malawi's Balaka district has entered production, with the first mineral export shipment expected before December 31. The mine is projected to generate approximately US$50 million in annual export earnings for Malawi and brings a new African ex-China source of rare earth supply online at a time of rising Western demand for supply-chain diversification.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "SILVER SLIDES TO $42.67 AS DOLLAR HITS 21-MONTH HIGH — HAWKISH FED PUTS $40 IN ANALYST CROSSHAIRS",
+    "url": "https://fxempire.com/forecasts/article/silver-outlook-hawkish-fed-pressure-could-send-prices-toward-40-1652138",
+    "source_name": "FXEmpire",
+    "category_slug": "gold-silver",
+    "snippet": "Silver fell to $42.67 on December 14 as the U.S. dollar climbed to its highest level in 21 months on the Fed's hawkish forward guidance for 2027. FXEmpire's forecast now cites $40 as the nearest structural support and $50 as resistance, with the metal now sitting more than 64% below its January 2026 peak — a correction driven primarily by leveraged speculator liquidation rather than any fundamental shift in physical supply-demand.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "COPPER MINERS ON PACE FOR WORST QUARTER SINCE 2022 AS LME PRICE TOUCHES YEAR LOW",
+    "url": "https://www.mining.com/copper-miners-on-course-for-worst-quarter-since-2022-as-price-touches-year-low/",
+    "source_name": "Mining.com",
+    "category_slug": "copper-base-metals",
+    "snippet": "Copper mining equities are heading for their worst quarterly performance since the 2022 bear market as the LME three-month price touched $11,615 per tonne — its lowest since late November. The selloff reflects a firmer U.S. dollar, two-more-hikes-in-2027 Fed guidance, rising exchange inventories, and Chinese smelters signaling output cuts, with Comex copper now off 23% from its September record near $6.93/lb.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "DISA URANIUM UPSIZES OVERSUBSCRIBED PRIVATE PLACEMENT TO US$150M+ — CRITICAL MINERALS RECYCLING FACILITY IN FOCUS",
+    "url": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/2044-tsx/iso/216480-isoenergy-s-strategic-investee-disa-uranium-upsizes-oversubscribed-private-placement-financing-to-over-us-150-million.html",
+    "source_name": "Junior Mining Network",
+    "category_slug": "uranium-energy",
+    "snippet": "DISA Uranium, a strategic investee of IsoEnergy (TSX: ISO), upsized its private placement to more than US$150 million after the round was oversubscribed, with proceeds earmarked for development of a Critical Mineral Recycling Facility. The oversubscription underlines sustained investor appetite for uranium exposure even as broader equity markets face headwinds from the Federal Reserve's December rate hike.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "WHITEROCK LITHIUM DRILLS 73m AT 2.35% Li2O AT SPODUMENE MOUNTAIN — BEST-EVER INTERCEPT",
+    "url": "https://discoveryalert.com/asx-stock-news/mining/wlc-whiterock-lithium-spodumene-mountain-drilling-results-december-2026/",
+    "source_name": "Discovery Alert",
+    "category_slug": "lithium-battery-metals",
+    "snippet": "WhiteRock Lithium (ASX: WLC) returned its best-ever drill intercept at Spodumene Mountain in Western Australia, hitting 73.0 metres at 2.35% Li2O from 110.2 metres depth. The result significantly extends known lithium mineralisation at the project and comes as most of the sector trades near multi-year lows — the kind of grade-and-width combination that tends to draw attention when the market turns.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "ZIMBABWE REAFFIRMS 2027 LITHIUM EXPORT BAN — MINE LICENCES AT RISK FOR OPERATORS WITHOUT LOCAL PROCESSING",
+    "url": "https://news.metal.com/newscontent/QRGK6AIBJIDLXWTCVOQPFOPGAZMXAGQILFGBLHY-smm-news-zimbabwes-president-reaffirms-domestic-lithium-processing-policy-ahead-of-2027-export-ban",
+    "source_name": "Shanghai Metals Market (SMM)",
+    "category_slug": "lithium-battery-metals",
+    "snippet": "Zimbabwe's President Emmerson Mnangagwa has reaffirmed the government will not reverse its mandate requiring lithium to be processed domestically before export, with the full ban taking effect in 2027. Mining companies operating in Zimbabwe — including those at Bikita Minerals and Prospect Resources' Arcadia project — must have local processing infrastructure in place or risk losing their operating licences.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "GOLD MINING STOCKS AFTER A 39% FALL: THE 'MINING CLOCK' SAYS MID-CYCLE, NOT SECULAR TOP",
+    "url": "https://discoveryalert.com/analysis/gold-mining-stocks-mining-clock-cycle-december-2026/",
+    "source_name": "Discovery Alert",
+    "category_slug": "opinion-analysis",
+    "snippet": "Discovery Alert applies the 'mining clock' cycle framework to gold equities after their 39% decline from 2026 highs, arguing the evidence points to a mid-cycle correction within a secular bull rather than a cycle peak. The analysis identifies current conditions — falling miner valuations, rising AISC near $1,930/oz, and investor capitulation — as historically consistent with phases that precede significant recoveries, not structural tops.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "GOLD MINERS DELIVER 2-3X LEVERAGE TO BULLION — AND IT WORKS IN BOTH DIRECTIONS, 24/7 WALL ST WARNS",
+    "url": "https://247wallst.com/personal-finance/2026/12/14/gold-miners-promise-more-bang-than-gold-itself-retirees-should-know-it-works-in-both-directions/",
+    "source_name": "24/7 Wall St.",
+    "category_slug": "opinion-analysis",
+    "snippet": "24/7 Wall St. examines gold mining equities as a leveraged play on bullion, noting they typically amplify gold's moves by 2-3x — a characteristic that cuts both ways. After GDX's 32% decline from its 2026 highs and global AISC hitting a record $1,930/oz in Q2, the piece argues investors must understand that buying miners in a correction means accepting higher volatility in exchange for the upside when — and if — the Fed pivot arrives.",
+    "is_featured": false,
+    "is_breaking": false
+  }
+]
