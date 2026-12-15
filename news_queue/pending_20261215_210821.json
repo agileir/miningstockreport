@@ -1,0 +1,56 @@
+[
+  {
+    "headline": "CHINA'S BIGGEST SMELTERS FLOAT 10%+ COPPER OUTPUT CUT — TC Hits –$189/t as Annual Benchmark Falls to Zero for 2026",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/china-copper-smelters-plan-output-cuts-as-processing-costs-bite",
+    "source_name": "Bloomberg",
+    "category_slug": "copper-base-metals",
+    "snippet": "China's major copper smelters proposed cutting production by more than 10% of designed capacity after spot treatment charges turned deeply negative — hitting –$189 per tonne mid-December — and the 2026 annual benchmark settled at zero. The move is aimed at rebuilding leverage in 2027 contract talks, though analysts note smelters made the same pledge in 2025 without following through.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "BRAZIL HALTS TWO $1B RARE EARTH PROJECTS — Viridis –9%, Meteoric Hit as Court Flags Uranium Mine Risk in Minas Gerais",
+    "url": "https://www.mining.com/brazil-court-orders-halt-to-almost-1-billion-in-rare-earths-projects/",
+    "source_name": "Mining.com",
+    "category_slug": "rare-earths",
+    "snippet": "Minas Gerais's State Court of Accounts suspended installation-licence reviews for Viridis Mining & Minerals' Colossus project and Meteoric Resources' Caldeira project — nearly US$1 billion in combined investment — over fears that environmental studies failed to assess contamination risk from a nearby former uranium mine being decommissioned by Indústrias Nucleares do Brasil. Viridis shares fell nearly 9% while Meteoric contested the court's jurisdiction over environmental licensing.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "GOLD DECOUPLES FROM DOLLAR HIGHS — What Historical Precedent Says Happens Next to Mining Stocks",
+    "url": "https://fxstreet.com/analysis/what-followed-when-gold-ignored-the-dollars-new-highs-202612151729",
+    "source_name": "FXStreet",
+    "category_slug": "opinion-analysis",
+    "snippet": "FXStreet's December 15 technical analysis identifies gold holding near $3,700 while the DXY pushes 21-month highs — a rare divergence — and reviews prior instances to gauge what followed for mining equities. The analyst concludes any resulting miners rally will be modest, with the sector's 2026 downtrend expected to reassert before year-end.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "MIATA METALS DRILLS 26.95m AT 3.33 g/t Au AT SELA CREEK — 1.5 km Gold Corridor Keeps Expanding in Suriname (TSXV:MMET)",
+    "url": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/3285-tsx-venture/mmet/216553-miata-intersects-26-95-m-at-3-33-g-t-au-and-49-50-m-at-1-45-g-t-au-at-big-berg-further-defining-1-5-km-mineralized-corridor-at-sela-creek-suriname.html",
+    "source_name": "Junior Mining Network",
+    "category_slug": "exploration-discovery",
+    "snippet": "Miata Metals (TSXV: MMET) returned 26.95 metres grading 3.33 g/t gold and a separate 49.50-metre interval at 1.45 g/t gold at the Big Berg zone of its Sela Creek Gold Project in Suriname, extending the combined mineralized corridor to 1.5 km. The ongoing 25,000-metre drill program has achieved near-100% hit rates across both the Big Berg and Jons Trend zones.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "COPPER MINERS SET FOR WORST QUARTER SINCE 2022 — Equities Underperform Spot as AI Demand Thesis Fades and Inventories Build",
+    "url": "https://www.indexbox.io/blog/copper-miners-face-steepest-quarterly-decline-since-2022/",
+    "source_name": "IndexBox",
+    "category_slug": "market-macro",
+    "snippet": "Copper mining equities are tracking their steepest quarterly decline since 2022 as spot prices retreat 22% from their September record of $14,694 per tonne to current levels near $11,490. The analysis flags over-priced AI data centre demand assumptions, rising LME inventories, and hawkish Fed rhetoric as the triple headwind pulling mining stocks below the metal's own drawdown.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "TOP 5 JUNIOR MINERS TO WATCH COMING OUT OF THIS CORRECTION — Analyst: Structural Bull Intact Despite 40–65% Drawdowns",
+    "url": "https://miningstockstoday.substack.com/p/the-top-5-mining-stocks-im-watching",
+    "source_name": "MiningStocksToday",
+    "category_slug": "opinion-analysis",
+    "snippet": "A December 15 Substack analysis names five junior mining stocks positioned for recovery despite a sector correction that has driven many names 40–65% below first-quarter 2026 peaks. The analyst argues commodity deficits and central bank reserve diversification keep the structural bull thesis intact, flagging a GDX close back above its 50-day moving average as the primary re-entry signal.",
+    "is_featured": false,
+    "is_breaking": false
+  }
+]
