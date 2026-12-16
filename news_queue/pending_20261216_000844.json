@@ -1,0 +1,92 @@
+[
+  {
+    "headline": "GOLD RECLAIMS $3,700, SILVER SURGES 2% — Precious Metals Shrug Off Hot Core PPI as Falling Oil Cushions Inflation Concerns",
+    "url": "https://www.kitco.com/news/article/2026-12-15/gold-reclaims-3700-silver-gains-nearly-2-falling-oil-prices-offset",
+    "source_name": "Kitco",
+    "category_slug": "gold-silver",
+    "snippet": "Spot gold finished December 15 at $3,702.80, up $37.90 (+1.03%), and silver gained nearly 2% despite hotter-than-expected core producer price data. The rebound came as falling oil prices offset persistent inflation signals, with the gold market showing resilience even as the US dollar pushed near 21-month highs — keeping analysts divided on whether the metals are set up for a year-end rally or one more leg lower.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "COPPER CRASHES TO ONE-YEAR LOW AT $11,501/T — 20% Slide From September Record Deepens on AI Spending Doubts and Fed Hike Fears",
+    "url": "https://bloomberg.com/news/articles/2026-12-15/copper-falls-to-one-year-low-on-ai-spending-doubts-fed-hikes",
+    "source_name": "Bloomberg",
+    "category_slug": "copper-base-metals",
+    "snippet": "LME copper touched $11,501 per tonne on December 15, its lowest level in a year, as markets priced in a potential Federal Reserve rate hike and the US dollar climbed to a 21-month high. The move extends a roughly 20% decline from copper's September record of $14,694/t, driven by investor scepticism about AI data centre demand assumptions, rising LME inventories, and hawkish Fed signals from St. Louis Fed President Musalem.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "DISA URANIUM LOCKS IN $150M+ FROM CONSTELLATION ENERGY AND PENSION FUNDS — Utah Mill Financing Is Largest U.S. Uranium Infrastructure Raise of 2026",
+    "url": "https://northernminer.com/news/pension-funds-join-disas-150m-utah-uranium-financing/1003903506",
+    "source_name": "The Northern Miner",
+    "category_slug": "uranium-energy",
+    "snippet": "DISA Uranium secured more than US$150 million for its planned uranium processing mill in Utah, with Constellation Energy joining two major pension funds as backers. The raise is the largest uranium infrastructure financing announced in the United States this year and signals growing institutional confidence in domestic uranium supply chains, arriving as the spot term price holds near a record $98 per pound.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "USA RARE EARTH FALLS TO 52-WEEK LOW ON $300M EQUITY RAISE — 55.4 Million Shares at $5.42 Alongside $650M 2027 Capital Plan",
+    "url": "https://globenewswire.com/news-release/2026/12/14/3420750/0/en/usa-rare-earth-announces-equity-offering-of-300-0-million.html",
+    "source_name": "GlobeNewswire",
+    "category_slug": "rare-earths",
+    "snippet": "USA Rare Earth announced agreements to issue 55.4 million common shares at $5.42 each for gross proceeds of approximately $300 million, sending the stock to a new 52-week low on December 14. The same day, the company unveiled a fully-funded $650 million 2027 capital plan targeting heavy rare earth production to address acute supply shortages outside China — the dilution hitting just as Pentagon waiver concerns already weighed on the sector.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "ORANO CHIEF: $98/LB URANIUM NOW JUSTIFIES NEW MINE LAUNCHES — French Giant Eyes 2028 Restart for Mothballed Namibia Project",
+    "url": "https://www.miningweekly.com/article/french-miner-says-uranium-prices-high-enough-to-launch-projects-2026-12-15",
+    "source_name": "Mining Weekly",
+    "category_slug": "uranium-energy",
+    "snippet": "Orano's mining chief said uranium term prices at current levels of roughly $98 per pound are sufficient to justify launching new extraction projects, adding that the company is evaluating a potential 2028 restart for a mothballed project in Namibia. The statement marks a shift from prior guidance by one of the world's largest uranium producers, suggesting higher prices are finally translating into new supply decisions.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "FIREFLY METALS ATTRACTS TIER-1 BANK AND OFFTAKE TERM INTEREST AT GREEN BAY — Newfoundland Copper-Gold Project Advances Toward Construction Finance (ASX/TSX: FFM)",
+    "url": "https://signalnewsbinghamton.com/press-releases/170359/firefly-receives-favourable-indicative-offers-for-debt-and-offtake/",
+    "source_name": "FireFly Metals (Press Release)",
+    "category_slug": "exploration-discovery",
+    "snippet": "FireFly Metals (ASX/TSX: FFM) reported receiving favourable indicative offers for its Green Bay copper-gold project in Newfoundland from tier-one banks, offtake customers, government export credit agencies, and other commercial lenders. The company said the breadth of interest allows it to advance toward binding term sheets and a construction decision, further de-risking one of Canada's most watched copper-gold development projects.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "AUSTRALIAN GOLD AND COPPER TRIPLES SOUTH COBAR TO 118M OZ SILVER-EQUIVALENT — Three-Deposit Resource Now 25.4Mt in Western NSW (ASX: AGC)",
+    "url": "https://discoveryalert.com/asx-stock-news/mining/agc-south-cobar-mineral-resource-triples-december-2026/",
+    "source_name": "Discovery Alert",
+    "category_slug": "exploration-discovery",
+    "snippet": "Australian Gold and Copper (ASX: AGC) reported that its South Cobar silver-gold-copper resource estimate tripled year-on-year to 118 million ounces of silver equivalent, covering 25.4 million tonnes across the Achilles, Evergreen, and Browns deposits in New South Wales. The majority sits in the Inferred category (63%), with the company targeting additional drilling to upgrade confidence ahead of a preliminary economic assessment.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "PIRATE GOLD DRILLS 660m OF COPPER-GOLD AT MOBY DICK — Mineralized Envelope Hits New Depth Record as 3km Strike Corridor Grows (TSXV: YARR)",
+    "url": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/2558-tsx-venture/yarr/216570-pirate-gold-expands-moby-dick-copper-gold-discovery-intersects-longest-mineralized-envelope-to-date.html",
+    "source_name": "Junior Mining Network",
+    "category_slug": "exploration-discovery",
+    "snippet": "Pirate Gold (TSXV: YARR) reported intersecting copper-gold mineralization from bedrock surface to 660 metres depth at its Treasure Island Project in central Newfoundland — the longest mineralized envelope drilled at the discovery to date. The grassroots Moby Dick porphyry-epithermal system now spans nearly three kilometres of strike, with significant portions of the target still undrilled and assays pending on recent step-out holes.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "HOT CHILI RETURNS 312m AT 0.43% CuEq FROM SURFACE AT LA VERDE — Chilean Porphyry Builds as First Resource Estimate Approaches (ASX: HCH)",
+    "url": "https://discoveryalert.com/asx-stock-news/mining/hch-hot-chili-la-verde-copper-gold-drill-results-december-2026/",
+    "source_name": "Discovery Alert",
+    "category_slug": "exploration-discovery",
+    "snippet": "Hot Chili (ASX: HCH) returned 312 metres grading 0.43% copper equivalent (0.36% Cu, 0.07 g/t Au) from surface in hole DKP105 at its La Verde copper-gold discovery in coastal Chile. The wide near-surface interval adds to a consistent series of thick, shallow porphyry intersections across the deposit as the company advances toward a maiden resource estimate.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "GOLD PRICE OUTLOOK: ANOTHER PULLBACK BEFORE THE RECOVERY? — Kitco Analysis Puts $3,572 as the Line Bears Must Break to End Bull Case",
+    "url": "https://www.kitco.com/opinion/2026-12-14/gold-price-outlook-will-another-pullback-come-recovery",
+    "source_name": "Kitco",
+    "category_slug": "opinion-analysis",
+    "snippet": "A December 14 Kitco technical analysis identifies $3,700 as the near-term pivot zone for gold, with bears targeting a retest of solid support at $3,572 as a potential washout before any 2027 recovery. The analysis notes gold is trading more than 30% below its 2026 peak of $5,337 and frames the current weakness as potentially corrective within a larger bull structure — but cautions that a close below the $3,540 52-week low would materially change the outlook.",
+    "is_featured": false,
+    "is_breaking": false
+  }
+]
