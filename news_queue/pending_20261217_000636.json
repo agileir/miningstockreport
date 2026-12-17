@@ -1,0 +1,74 @@
+[
+  {
+    "headline": "LUTNICK FACES SCRUTINY OVER SECRETIVE RARE EARTH MINING DEAL — Congress Calls Commerce Secretary to Testify",
+    "url": "https://kgou.org/politics-and-government/2026-12-16/commerce-secretary-howard-lutnick-faces-scrutiny-over-rare-earth-mining-deal",
+    "source_name": "NPR / KGOU",
+    "category_slug": "rare-earths",
+    "snippet": "Commerce Secretary Howard Lutnick is under congressional scrutiny over a secretive multibillion-dollar government rare earth minerals mining deal as he prepares to testify before Congress about Nvidia — directly raising conflict-of-interest questions in U.S. critical minerals policy at a pivotal moment for the sector.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "INDIA OPENS FIRST COMMERCIAL RARE EARTH MAGNET PLANT — Nation Still Imports 90% of Permanent Magnets From China",
+    "url": "https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters",
+    "source_name": "Al Jazeera",
+    "category_slug": "rare-earths",
+    "snippet": "India inaugurated its first commercial-scale rare earth permanent magnet manufacturing facility near Hyderabad on December 14, a strategic step toward reducing dependence on Chinese-supplied magnets used in EV motors and wind turbines. Despite the milestone, India still imports approximately 90% of its permanent magnets from China, illustrating the deep supply chain gap that Western-allied nations are racing to close.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "BRAZIL COURT HALTS $1B IN RARE EARTH PROJECTS — Viridis Mining and Meteoric Resources Environmental Licences Suspended",
+    "url": "https://www.canadianminingjournal.com/news/brazil-court-orders-halt-to-almost-us1b-in-rare-earths-projects/",
+    "source_name": "Canadian Mining Journal",
+    "category_slug": "rare-earths",
+    "snippet": "Brazil's state audit court ordered regulators to suspend environmental licensing for rare earths projects owned by Viridis Mining and Meteoric Resources, with combined development costs approaching $1 billion. The ruling is advisory and not immediately binding, but signals intensifying regulatory risk for foreign-backed rare earth development in Goiás — the same state where Rare Earths Americas is simultaneously expanding its Homer-A discovery.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "ORANO SAYS URANIUM PRICES NOW HIGH ENOUGH TO LAUNCH NEW MINES — World No.3 Producer Backs Sector Expansion at $98/lb",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/french-miner-says-uranium-prices-high-enough-to-launch-projects",
+    "source_name": "Bloomberg",
+    "category_slug": "uranium-energy",
+    "snippet": "Orano, the world's third-largest uranium producer, said the current price environment supports enough new mine development to meet projected demand — a signal that the long-term U3O8 contract price near $98/lb is now commercially viable for Tier 2 and 3 projects to advance. The statement validates the investment thesis for junior uranium developers that have been awaiting utility buying confirmation before sanctioning new capital expenditure.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "NOVO RESOURCES WRAPS 2,237m AT CLONE PROSPECT — Wyloo Chips Return High-Grade Antimony and Zinc in NSW",
+    "url": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/1226-tsx/nvo/216723-exploration-and-corporate-update.html",
+    "source_name": "Junior Mining Network",
+    "category_slug": "exploration-discovery",
+    "snippet": "Novo Resources completed 2,237 metres of reverse circulation drilling across 13 holes at the Clone Prospect in Tibooburra, New South Wales, with assay results expected in early Q1 2027. Separately, rock chip sampling at the Wyloo prospect returned high antimony and zinc grades, adding a critical minerals angle to what had been a gold-focused Australian exploration portfolio.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "FIDELITY MINERALS RESUMES AT LAS HUAQUILLAS — Resource Estimate Prep Begins at Peru Copper-Gold Project (TSXV: FMN)",
+    "url": "https://juniorminingnetwork.com/junior-miner-news/press-releases/1434-tsx-venture/fmn/216716-fidelity-minerals-resumes-exploration-at-las-huaquillas-project.html",
+    "source_name": "Junior Mining Network",
+    "category_slug": "exploration-discovery",
+    "snippet": "Fidelity Minerals has resumed field operations at its Las Huaquillas copper-gold project in northern Peru, with the team focused on confirming historical underground sampling results and laying groundwork for a new resource estimate. The resumption ends a pause in work at the project and signals management's intent to advance toward a drill-ready resource target.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "GOLD SECTOR SPLITS: ROYALTY FIRMS HOLD AS BARRICK, NEWMONT, KINROSS CRACK — Franco-Nevada Leads Dec. Monthly Report",
+    "url": "https://stockmarketwatch.com/metal/gold/reports/december-2026",
+    "source_name": "StockMarketWatch",
+    "category_slug": "opinion-analysis",
+    "snippet": "December's gold equities monthly report finds the sector in extreme dispersion as physical gold falls roughly 6.3% over the month: royalty companies including Franco-Nevada demonstrate resilience while primary producers Barrick, Newmont, and Kinross face margin compression and equity sell-offs. The divergence points to investors paying for cash-flow certainty over production optionality at gold prices near $3,600.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "LITHIUM HITS ONE-YEAR LOW — Jianxiawo Tailwind Gone; Cobalt Forecast -21% in 2027",
+    "url": "https://sprott.com/insights/critical-materials-mining-monthly-december-2026/",
+    "source_name": "Sprott",
+    "category_slug": "lithium-battery-metals",
+    "snippet": "Sprott's December critical materials monthly reports lithium hitting a fresh one-year low as the demand pull from China's Jianxiawo mine closure earlier in 2026 dissipates, while analysts forecast cobalt prices to fall a further 21% through 2027 amid persistent supply surplus. The bearish battery metals outlook contrasts sharply with uranium's $98/lb record term price, deepening the split between nuclear fuel and EV battery chemistry investment cases.",
+    "is_featured": false,
+    "is_breaking": false
+  }
+]
