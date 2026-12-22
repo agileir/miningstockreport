@@ -1,0 +1,74 @@
+[
+  {
+    "headline": "GOLD SLIPS BELOW $3,600 AS 10-YEAR YIELD TOPS 5% \u2014 Three-Week Low With Fed Hike Odds Near 85% for January",
+    "url": "https://finscans.com/news/2026/12/22/gold-slips-below-3600-as-10-year-yields-top-5-and-oil",
+    "source_name": "FinScans",
+    "category_slug": "gold-silver",
+    "snippet": "Spot gold fell about 1% Monday to $3,618.68, its weakest since Dec. 2, and traded near $3,590 Tuesday as the 10-year Treasury yield closed above 5% for the first time since Dec. 9. CME FedWatch prices roughly 83-85% odds of a January quarter-point hike.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "DUNDEE HITS 15.95m @ 34.8 g/t GOLD, 215 g/t SILVER AT SHOVELNOSE \u2014 111 of 117 Infill Holes Now Reported, BC",
+    "url": "https://thecanadianpressnews.ca/globenewswire_press_releases/dundee-reports-15-95m-grading-34-8-g-t-au-and-215-g-t-ag/article_4c0ed796-4e97-55cf-85cd-c35a30adee6f.html",
+    "source_name": "GlobeNewswire",
+    "category_slug": "exploration-discovery",
+    "snippet": "Dundee/Westhaven Gold reports 15.95m grading 34.8 g/t Au and 215 g/t Ag in hole SNR26-169 at the South Zone deposit. Assays are in for 111 of the 117-hole, 37,242m resource infill program.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "USA RARE EARTH CLOSES $2.8B SERRA VERDE BUY \u2014 Brazil's Pela Ema Is Only Non-Asian Producer of All 4 Magnet Rare Earths",
+    "url": "https://fool.com/investing/2026/12/21/the-pentagon-s-ban-on-chinese-rare-earth-magnets-starts-jan-1-here-s-the-stock-with-the-most-to-gain-and-it-s-down-about-80",
+    "source_name": "Motley Fool",
+    "category_slug": "rare-earths",
+    "snippet": "USA Rare Earth has closed its $2.8B purchase of Serra Verde, ahead of the Pentagon's ban on Chinese rare-earth magnets that takes effect Jan. 1. The stock is still roughly 80-90% below its 2025 peak.",
+    "is_featured": true,
+    "is_breaking": false
+  },
+  {
+    "headline": "TARGA HITS GOLD IN 8 OF 10 HOLES AT OPINACA \u2014 Footprint Stretches to 5.1 km, New Elby Zone Discovery (CSE: TEX)",
+    "url": "https://www.investorideas.com/news/2026/mining/12225-junior-miner-targa-cse-tex-hits-gold-in-8-of-10-holes.asp",
+    "source_name": "Investorideas",
+    "category_slug": "exploration-discovery",
+    "snippet": "Targa Exploration released all Phase 2 assays from Quebec's Opinaca project, extending the Tillow Zone trend to 5.1 km and announcing a new bedrock gold discovery at the Elby Zone.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "NEVADA KING EXTENDS ATLANTA RESOURCE NORTHEAST \u2014 2.15 g/t Au OVER 10.7m, 1.28 g/t OVER 19.5m AT SPLAY ZONE",
+    "url": "https://investingnews.com/nevada-king-extends-mineralization-to-the-northeast-of-the-atlanta-resource-with-2-15-g-t-au-over-10-7m-and-1-28-g-t-au-over-19-5m-at-splay-zone/",
+    "source_name": "Investing News",
+    "category_slug": "exploration-discovery",
+    "snippet": "Nevada King's hole AT26ET-042 cut 2.15 g/t Au over 10.7m at the Splay Zone, northeast of the Atlanta pit. More than 2,500 samples from 56 holes are still awaiting assay.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "BRUNSWICK CUTS 2.02% Li2O OVER 20.6m AT MIRAGE \u2014 Hole MR-26-121 Adds to Quebec Lithium Push (TSXV: BRW)",
+    "url": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/1216-tsx-venture/brw/217034-brunswick-exploration-intersects-2-02-li2o-over-20-6-meters-in-2026-drill-results-at-mirage.html",
+    "source_name": "Junior Mining Network",
+    "category_slug": "lithium-battery-metals",
+    "snippet": "Brunswick Exploration intersected 2.02% Li2O over 20.6m in hole MR-26-121 at its Mirage lithium project as it reports 2026 drill results.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "SILVER SINKS TO ~$42 \u2014 Down Nearly 37% From a Year Ago as Yields and Dollar Pressure Metals",
+    "url": "https://finance.yahoo.com/personal-finance/investing/article/silver-prices-today-tuesday-december-22-2026-silver-prices-down-nearly-37-compared-to-last-year-123806701.html",
+    "source_name": "Yahoo Finance",
+    "category_slug": "gold-silver",
+    "snippet": "Silver opened Tuesday near $42.03/oz, down nearly 37% year over year, as rising Treasury yields weigh on non-yielding precious metals.",
+    "is_featured": false,
+    "is_breaking": false
+  },
+  {
+    "headline": "GOLD MINERS BLEED AS YIELDS HIT 5.02% \u2014 Agnico Down 3.8%, Newmont Down 1.9% Last Week",
+    "url": "https://www.riotimesonline.com/gold-silver-precious-metals-monday-december-21-2026/",
+    "source_name": "Rio Times",
+    "category_slug": "market-macro",
+    "snippet": "Gold equities slipped again as the 10-year yield hit 5.02% Monday; a gold fund fell 0.8% while GDX had still gained about 5% over the past week.",
+    "is_featured": false,
+    "is_breaking": false
+  }
+]
