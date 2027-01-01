@@ -1,0 +1,42 @@
+{
+  "ticker": "CRI",
+  "exchange": "TSXV",
+  "management_score": 2,
+  "management_notes": "Small team actively running multiple drill programs in 2026 (Black Raven spring assays August 2026, Frost Cove fall program announced, Golden Baie option deal TSXV-approved March 2026). Optioning Golden Baie showed strategic initiative in consolidating the central Newfoundland antimony-gold district. However no insider ownership data is publicly available, and management has not yet advanced any project to a NI 43-101 resource estimate despite multi-year exploration at Frost Cove.",
+  "geology_score": 3,
+  "geology_notes": "High-grade antimony intercepts across multiple targets: 7.25% Sb over 1.98m at Frost Cove (March 2026), 10%+ Sb and 1.0+ g/t Au at Black Raven (August 2026 final assays), and massive stibnite seams observed at Frost Cove. Grade is excellent for antimony \u2014 7-10% Sb is tier-1 quality. Scale and continuity are unproven: no NI 43-101 resource estimate exists on any project. The Frost Cove NI 43-101 technical report dates to August 2023 and predates most of the recent drilling. Golden Baie is newly optioned and entirely early-stage. A web search also surfaced a later release citing 19.23% Sb over 1.40m at Frost Cove North, and a May 22, 2026 company update revising previously disclosed Frost Cove results (details not reviewed).",
+  "capital_score": 2,
+  "capital_notes": "316.7M shares outstanding is elevated for an explorer with no resource estimate. Warrant overhang is minimal at 2.625M warrants (low near-term dilution risk). Stock option pool is 23.45M. Fully diluted share count is 342.8M. No flow-through tranches were detected in the April 2026 interim MD&A, and no flow-through financing history is apparent from the extracted data or my existing knowledge of the company. At recent prices near C$0.085 (June 2026), market cap is approximately C$27M fully diluted \u2014 not unreasonable for the asset base, but the high share count limits leverage on any resource discovery.",
+  "catalyst_score": 2,
+  "catalyst_notes": "Latest confirmed news is the August 28, 2026 Black Raven final assays and the fall Frost Cove program launch; a single news search on 2027-01-01 surfaced nothing newer. Fall program assays, a maiden NI 43-101 resource, or a financing are the potential catalysts. Four months of silence after an active field season is a yellow flag.",
+  "acquisition_score": 2,
+  "acquisition_notes": "No NI 43-101 resource estimate on any property makes P/NAV comparison impossible. Antimony's status as a critical and strategic mineral (defense batteries, semiconductors, flame retardants) and Canada's favorable regulatory environment make the asset strategically attractive to a major or mid-tier acquirer. However, without a defined resource, transaction comps and acquisition premia cannot be quantified. No NAV per share assigned.",
+  "verdict": "WATCH",
+  "analyst_summary": "Churchill Resources (CRI.V) stays on WATCH, low confidence. 2026 drilling at Frost Cove/Black Raven returned high-grade antimony (7.25% Sb over 1.98m; 10%+ Sb with 1.0+ g/t Au; 19.23% Sb over 1.40m reported at Frost Cove North) and the Golden Baie option extended the footprint. No NI 43-101 resource exists on any project, so valuation is not possible, and 316.7M shares outstanding is high for the stage; warrant overhang is small at 2.6M. Fall 2026 program results were not found in this run's single news search on 2027-01-01 (latest item dated August 28, 2026). A May 22, 2026 company release corrected data compilation discrepancies in the March Frost Cove results, which lowers confidence in headline grades. Downgrade to AVOID if neither assays nor a resource timeline appear by Q1 2027.",
+  "confidence": "low",
+  "nav_per_share": null,
+  "current_price": null,
+  "resource_measured": null,
+  "resource_indicated": null,
+  "resource_inferred": null,
+  "reserve_proven": null,
+  "reserve_probable": null,
+  "shares_issued_outstanding": 316681940,
+  "shares_fully_diluted": 342756940,
+  "share_instruments": [
+    {
+      "type": "warrant",
+      "count": 2625000,
+      "strike_price": null,
+      "expiry": null,
+      "notes": "summary count only \u2014 strike/expiry not extracted from MD&A summary table"
+    },
+    {
+      "type": "option",
+      "count": 23450000,
+      "strike_price": null,
+      "expiry": null,
+      "notes": "summary count only \u2014 strike/expiry not extracted from MD&A summary table"
+    }
+  ]
+}
